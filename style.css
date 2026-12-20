@@ -1,0 +1,17 @@
+.main-news {
+    background-color: #cfe2ff;
+    min-height: 400px;
+}
+.post {
+    background-color: #ffffff;
+    border: 1px solid #999;
+    min-height: 130px;
+}
+.banner {
+    background-color: #f8d7da;
+    min-height: 180px;
+}
+.sidebar {
+    background-color: #d1e7dd;
+    min-height: 200px;
+}
